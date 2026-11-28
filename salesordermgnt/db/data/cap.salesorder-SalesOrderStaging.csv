@@ -1,0 +1,6 @@
+ID,customerReference,salesOrderType,salesOrg,distributionChannel,division,soldToparty,shipToParty,material,orderQty,dic,adviceCode,fundCode,projectCode,status,createdSalesOrder,statusMessage,processedAt,createdAt,createdBy,modifiedAt,modifiedBy
+32ccd86a-4f83-497f-a00a-1fa5eb1f0150, 4600150752, OR, 1710, 10, 0, USCU_S10, USCU_S10, MZ-FG-C900, 1, A01, 5G, 80, 122
+871f815c-50cd-43da-afd1-64286fe825fb, 4600150753, OR, 1710, 10, 0, USCU_S10, USCU_S10, MZ-FG-C900, 1, A02, 5G, 80, 122
+36bff771-6152-4413-a8a4-636b6df273f6, 4600150754, OR, 1710, 10, 0, USCU_S10, USCU_S10, MZ-FG-C900, 1, A03, 5G, 80, 122
+0e8de470-1e24-41c1-9694-4924e89c8842, 4600150755, OR, 1710, 10, 0, USCU_S10, USCU_S10, MZ-FG-C900, 1, A04, 5G, 80, 122
+7be16e4e-8620-4e45-b6f4-b1a16fbbeb06, 4600150756, OR, 1710, 10, 0, USCU_S10, USCU_S10, MZ-FG-C900, 1, A05, 5G, 80, 122

@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "salesordermgnt_db",
+            "group": "SalesOrder Group",
+            "database": "${workspaceFolder:projects}/salesordermgnt/sqlite.db"
+        }
+    ]
+}

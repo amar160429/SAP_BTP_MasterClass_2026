@@ -1,0 +1,7 @@
+<mvc:View controllerName="com.zarantech.scp.ui.salesorderupload.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="idMain" title="Sales Order Management">
+    
+    </Page>
+</mvc:View>
