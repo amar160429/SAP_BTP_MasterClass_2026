@@ -1,7 +1,85 @@
 <mvc:View controllerName="com.zarantech.scp.ui.salesorderupload.controller.Main"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
+    xmlns="sap.m" xmlns:u="sap.ui.unified">
     <Page id="idMain" title="Sales Order Management">
-    
+    <content>
+        <VBox class="sapUiSmallMargin">
+        <Panel headerText="Upload Excel File (.xlsx)" expandable="false" expand="true">
+        <HBox alignItems="Center">
+        <u:FileUploader id="idFileUploader" name="POFileUploader" fileType="xlsx,xls" placeholder="Choose file to upload salesorder.xlsx" change="onFileSelected" class="sapUiLargeMarginEnd">
+        </u:FileUploader>
+        <Button id="idUploadBtn" text="Upload and Save to Staging" press="onUploadPress" type="Emphasized"/>
+        <ToolbarSpacer />
+        <Button id="idCreateSalesOrder" text="Process File (Create Sales Order)" type="Accept" press="onProcessPress"/>
+        </HBox>
+        </Panel>
+
+        <Table id="idStatigingTable" growing="true" growingThreshold="10" items="{/StagingRecords}" class="sapUiSmallMarginTop">
+        <columns>
+        <Column width="110px"><Text text="Status"></Text> </Column>
+        <Column>
+        <Text text="Sales Order"/>
+        </Column>
+        <Column>
+        <Text text="customerReference"/> 
+        </Column>
+        <Column>
+        <Text text="salesOrderType" />
+        </Column>
+        <Column>
+        <Text text="salesOrg" />
+        </Column>
+        <Column>
+        <Text text="distributionChannel" />
+        </Column>
+        <Column>
+        <Text text="division"/>
+        </Column>
+        <Column>
+        <Text text="soldToparty"></Text>
+        </Column>
+        <Column>
+        <Text text="shipToParty"></Text>
+        </Column>
+        <Column>
+        <Text text="material"></Text>
+        </Column>
+        <Column>
+        <Text text="orderQty"/>
+        </Column>
+        <Column>
+        <Text text="fundCode"></Text>
+        </Column>
+        <Column>
+        <Text text="projectCode"></Text>
+        </Column>
+        <Column>
+        <Text text="Log / Message"></Text>
+        </Column>
+        </columns>
+        <items>
+        <ColumnListItem >
+        <cells>
+        <Text text="{status}"></Text>
+        <ObjectIdentifier title="{createdSalesOrder}"></ObjectIdentifier>
+        <Text text="{customerReference}"></Text>
+        <Text text="{salesOrderType}"></Text>
+        <Text text="{salesOrderType}"></Text>
+        <Text text="{distributionChannel}"></Text>
+        <Text text="{division}"></Text>
+        <Text text="{soldToparty}"></Text>
+        <Text text="{shipToParty}"></Text>
+        <Text text="{material}"></Text>
+        <Text text="{orderQty}"></Text>
+        <Text text="{fundCode}"></Text>
+        <Text text="{projectCode}"></Text>
+        <Text text="{statusMessage}"></Text>
+        </cells>
+        </ColumnListItem>
+        </items>
+        
+        </Table>
+        </VBox>
+    </content>
     </Page>
 </mvc:View>
